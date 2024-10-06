@@ -11,7 +11,7 @@
 Simbashlog is powerful yet user-friendly.
 
 - It makes it possible to log almost anything.
-- It has a modular structure and consists of 2 main logs:
+- It has a modular structure and consists of 2 main parts:
     - [simbashlog](https://github.com/fuchs-fabian/simbashlog)
     - [simbashlog notifier](https://github.com/fuchs-fabian/simbashlog-notifiers)
 
