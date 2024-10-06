@@ -15,7 +15,7 @@ Simbashlog is powerful yet user-friendly.
     - [simbashlog](https://github.com/fuchs-fabian/simbashlog)
     - [simbashlog notifier](https://github.com/fuchs-fabian/simbashlog-notifiers)
 
-## Topics which are assigned to simbashlog:
+## Topics which are assigned to simbashlog
 
 - [simbashlog](https://github.com/topics/simbashlog)
 - [simbashlog-notifier](https://github.com/topics/simbashlog-notifier)
