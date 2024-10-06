@@ -29,7 +29,7 @@ If you do not want to (or cannot) source `simbashlog`, then you can add somethin
 
 ```bash
 LOG_LEVEL=6
-LOG_DIR="/var/log"
+LOG_DIR="/var/log/"
 NOTIFIER="simbashlog-example-notifier"
 
 function log {
