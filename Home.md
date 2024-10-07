@@ -84,7 +84,11 @@ function log {
     fi
 
     # Execute simbashlog command
-    "${simbashlog_command[@]}" || echo "Failed to execute: simbashlog"
+    "${simbashlog_command[@]}" ||
+        {
+            echo "Failed to execute: simbashlog"
+            exit 1
+        }
 
     # Exit if severity is error or higher
     if [[ "$severity_code" -lt 3 ]]; then
